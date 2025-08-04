@@ -1,0 +1,45 @@
+<header class="container mx-auto px-4 flex justify-between items-center py-5">
+  <h4
+    class="font-black text-xl lg:text-3xl bg-gradient-to-r from-secondaryColor to-primaryColor inline-block text-transparent bg-clip-text"
+  >
+    <a href="" class="uppercase">Voyager </a>
+  </h4>
+  <ul
+    class="lg:flex justify-between items-center space-x-10 relative z-10 hidden"
+  >
+    @for (item of ["Destinations","Hotels","Flights","Bookings"]; track $index)
+    {
+    <li class="font-semibold text-base">
+      <a class="cursor-pointer hover:text-orange-300">{{ item }}</a>
+    </li>
+    }
+
+    <button class="btn">Login</button>
+    <button class="btn btn-outline">Sign Up</button>
+    <select class="btn btn-outline border-0 outline-0 active:outline-0">
+      <option value="EN">EN</option>
+    </select>
+  </ul>
+
+  @if (isNavOpen) {
+  <ul
+    class="flex flex-col justify-center items-center z-20 lg:hidden bg-white px-7 py-8 w-3/4 absolute top-0 right-0 space-y-7 min-h-screen"
+  >
+    <button class="absolute top-3 left-3" (click)="closeNavItems()">
+      <ng-icon name="ionClose" size="20" />
+    </button>
+    @for (item of ["Destinations","Hotels","Flights","Bookings"]; track $index)
+    {
+    <li class="font-semibold text-base">
+      <a class="cursor-pointer hover:text-orange-300">{{ item }}</a>
+    </li>
+    }
+
+    <button class="btn btn-outline relative z-10">Sign in</button>
+  </ul>
+  }
+  <button class="btn btn-outline relative z-10">Login</button>
+  <button class="relative z-10 lg:hidden" (click)="openNavItems()">
+    <ng-icon name="ionMenuOutline" size="20" />
+  </button>
+</header>

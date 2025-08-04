@@ -1,0 +1,15 @@
+<main class="mt-20 container mx-auto px-4">
+  <app-section-header title="CATEGORY" description="We Offer Best Services" />
+
+  <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+    @for (item of categories; track item.id) {
+    <article
+      class="flex justify-center items-center flex-col space-y-3 shadow p-4"
+    >
+      <img [src]="item.imagePath" [alt]="item.title" class="w-20" />
+      <h3 class="text-xl font-semibold text-primaryColor">{{ item.title }}</h3>
+      <p class="text-base text-center text-textColor">{{ item.decription }}</p>
+    </article>
+    }
+  </section>
+</main>

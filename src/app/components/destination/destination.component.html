@@ -1,0 +1,21 @@
+<main class="container px-4 mx-auto mt-32 my-5">
+  <app-section-header title="Top Selling" description="Top Destinations" />
+
+  <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 my-10">
+    @for (item of destinations; track item.id) {
+    <article class="w-full">
+      <img [src]="item.imagePath" [alt]="" class="w-full h-96 object-center" />
+      <div class="shadow rounded-b-xl px-4 py-6 drop-shadow-2xl">
+        <div class="flex justify-between items-center my-4 text-textColor">
+          <h3>{{ item.place }}</h3>
+          <p>{{ item.price }}</p>
+        </div>
+        <div class="flex justify-start items-center gap-3">
+          <img src="images/navigation.png" alt="" />
+          <p>{{ item.days }}</p>
+        </div>
+      </div>
+    </article>
+    }
+  </section>
+</main>

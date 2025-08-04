@@ -1,0 +1,59 @@
+<footer class="mx-auto container px-4 py-20">
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
+    <div class="">
+      <h4 class="font-black text-2xl">
+        <a href="" class="uppercase">Voyager </a>
+      </h4>
+      <p>Book your trip in minute, get full Control for much longer.</p>
+    </div>
+
+    <div class="">
+      <h3 class="font-bold text-xl">Company</h3>
+      <ul class="mt-5 space-y-3">
+        @for (item of ["About","Careers", "Mobile"]; track $index) {
+        <li>{{ item }}</li>
+        }
+      </ul>
+    </div>
+    <div class="">
+      <h3 class="font-bold text-xl">Contact</h3>
+      <ul class="mt-5 space-y-3">
+        @for (item of ["Help/FAQ","Press", "Affilates"]; track $index) {
+        <li>{{ item }}</li>
+        }
+      </ul>
+    </div>
+    <div class="">
+      <h3 class="font-bold text-xl">More</h3>
+      <ul class="mt-5 space-y-3">
+        @for (item of ["Airlinefees","Airline", "Low fare tips"]; track $index)
+        {
+        <li>{{ item }}</li>
+        }
+      </ul>
+    </div>
+
+    <div class="">
+      <ul class="flex justify-between items-center">
+        <li>
+          <ng-icon name="ionLogoFacebook" />
+        </li>
+        <li>
+          <ng-icon name="ionLogoInstagram" />
+        </li>
+        <li>
+          <ng-icon name="ionLogoX" />
+        </li>
+        <li>
+          <ng-icon name="ionLogoYoutube" />
+        </li>
+      </ul>
+
+      <p class="font-semibold text-xl mt-4">Discover our app</p>
+      <div class="flex ga5 mt-7 justify-center items-center gap-3">
+        <img src="images/play-2.png" alt="" class="cursor-pointer" />
+        <img src="images/play-1.png" alt="" class="cursor-pointer" />
+      </div>
+    </div>
+  </div>
+</footer>

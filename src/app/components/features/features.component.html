@@ -1,0 +1,45 @@
+<main class="px-4 container mx-auto">
+  <section class="grid lg:grid-cols-2 items-start gap-10">
+    <div class="">
+      <app-section-aside
+        title="Book your next trip in 3 easy steps"
+        subtitle="Easy and Fast"
+      />
+      <ul class="mt-5 space-y-7">
+        @for (item of features; track item.id) {
+        <li>
+          <article class="flex justify-start items-center gap-4">
+            <div>
+              <img
+                [src]="item.imagePath"
+                [alt]="item.title"
+                class="w-12 h-12 object-contain"
+              />
+            </div>
+            <div class="w-full lg:w-2/3">
+              <h4 class="font-bold text-xl">{{ item.title }}</h4>
+              <p class="font-normal text-base">{{ item.description }}</p>
+            </div>
+          </article>
+        </li>
+        }
+      </ul>
+    </div>
+
+    <div class="w-full flex justify-end">
+      <img src="images/feat-1.png" alt="" class="w-full" />
+    </div>
+  </section>
+
+  <div class="grid lg:grid-cols-2 mt-20 py-10">
+    <app-section-aside
+      subtitle="Testimonials"
+      title="What people say
+about Us."
+    />
+
+    <div class="w-full flex justify-end">
+      <img src="images/feat-5.png" alt="" class="w-full" />
+    </div>
+  </div>
+</main>
